@@ -206,8 +206,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://downloads.sourceforge.net/sourceforge/hplip/hplip-3.26.6.tar.gz",
-                    "sha256": "5fb2235a9cb6ec07cb4786c4066b151359c301324d54aaabf69ae7eef35606b3",
+                    "url": "https://sourceforge.net/projects/hplip/files/hplip/3.26.10/hplip-3.26.10.tar.gz",
+                    "sha256": "55ddf24e22d3050bbbfd95ffd797c20f83d6e962bb40157b3e07a35d9e5eec45",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1327,
@@ -224,8 +224,7 @@
                         "patches/0004-hplip-covscan.patch",
                         "patches/0005-hplip-orblite-use-const.patch",
                         "patches/0017-Workaround-patch-for-missing-Python3-transition-of-t.patch",
-                        "patches/0099-flatpak.patch",
-                        "patches/hplip-gcc15-stdc23.patch"
+                        "patches/0099-flatpak.patch"
                     ]
                 },
                 {
