@@ -219,7 +219,6 @@
                     "type": "patch",
                     "paths": [
                         "patches/0001-hplip-scan-hpaio-include.patch",
-                        "patches/0002-hplip-hpaio-gcc14.patch",
                         "patches/0003-hplip-scan-orblite-c99.patch",
                         "patches/0004-hplip-covscan.patch",
                         "patches/0005-hplip-orblite-use-const.patch",
